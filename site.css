@@ -1,4 +1,4 @@
-@font-face{font-family:Head;src:url(/head.woff2) format("woff2");font-weight:500 900;font-display:swap}
+@font-face{font-family:Head;src:url(/head.woff2) format("woff2");font-weight:500 900;font-display:swap}@font-face{font-family:Head;src:url(/head-cyr.woff2) format("woff2");font-weight:500 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 :root{color-scheme:light;--teal:#a84a5c;--deep:#6e2034;--mint:#f8ecea;--coral:#d5500f;--sun:#ffcf5c;--ink:#281e22;--soft:#665a5f;--line:#e6d9d8;--paper:#fff}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
@@ -33,3 +33,7 @@ footer{background:var(--deep);color:#f3dade;padding:30px max(5vw,16px);font-size
 .grid.th{grid-template-columns:repeat(auto-fill,minmax(196px,1fr))}td .c+.c{margin-top:8px}.many{font-size:15px;color:var(--soft)}
 .article{max-width:760px!important;font-size:18px;line-height:1.62}.article h2{margin-top:36px}.article .lead{font-size:20px;color:var(--soft)}.article figure{margin:22px 0}.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.pics img{width:100%;border-radius:12px}figcaption{font-size:15px;color:var(--soft);margin-top:6px}.wrap{overflow-x:auto}.article li{margin-bottom:10px}.article .cta{background:var(--mint);border-radius:20px;padding:20px 24px;margin:30px 0}.article .cta .btn{margin-top:12px;color:#fff}
 @media(max-width:760px){.pair thead{display:table-header-group}.pair tr{display:table-row}.pair td{display:table-cell;padding:9px 8px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}.pair th{vertical-align:bottom}.pair .c{flex-direction:column;align-items:flex-start;gap:4px}}
+.langs{display:flex;flex-wrap:wrap;gap:6px 16px}.langs a[aria-current]{font-weight:700;text-decoration:none}
+.tool th::first-letter{text-transform:uppercase}
+@media(max-width:760px){.pair{table-layout:fixed}.pair th,.pair small{hyphens:auto;overflow-wrap:anywhere}.pair small{font-size:13px}.pair td,.pair th{padding-right:4px}.pair th{font-size:13.5px}.num{font-size:24px}}
+@media(max-width:480px){h1:lang(de){font-size:28px;hyphens:manual}.outs{gap:10px}}
